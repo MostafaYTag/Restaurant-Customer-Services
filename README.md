@@ -114,7 +114,7 @@ A one-minute walkthrough of the idea and the flow:
 
 **Customer:**
 
-    عايز أوردر كشري وسط وكوباية عصير
+    عايز أوردر بيتزا وسط 
 
 **The agent:**
 
